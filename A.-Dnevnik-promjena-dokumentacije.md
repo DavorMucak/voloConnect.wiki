@@ -5,4 +5,5 @@
 | 0.3 | Dodavanja opisa projektnog zadatka | Noa Oreški | 3.11.2024 |
 | 0.4 | Dodavanja funkcionalnih i nefunkcionalnih zahtjeva, dodavanje dionika sustava, ažuriranje dnevnika sastajanja | Noa Oreški | 4.11.2024 |
 | 0.5 | Dodavanje još nekih obrazaca uporabe, ažuriranje dnevnika sastajanja | Noa Oreški | 5.11.2024 |
+| 0.6 | Dodavanje obrazaca uporabe | Noa Oreški | 6.11.2024 |
 
