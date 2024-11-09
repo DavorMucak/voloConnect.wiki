@@ -7,4 +7,7 @@
 | 0.5 | Dodavanje još nekih obrazaca uporabe, ažuriranje dnevnika sastajanja | Noa Oreški | 5.11.2024 |
 | 0.6 | Dodavanje obrazaca uporabe | Noa Oreški | 6.11.2024 |
 | 0.7 | Ažuriranje obrazaca uporabe | Noa Oreški | 7.11.2024 |
+| 0.8 | Dodavanje sekvencijskih dijagrama | Danijela Džapo | 8.11.2024 |
+| 0.9 | Ažuriranje obrazaca uporabe, dodavanje UC dijagrama, ažuriranje dnevnika sastajanja | Noa Oreški | 8.11.2024 |
+| 1.0 | Dodavanje modela baze podataka | Dora Špoler | 8.11.2024 |
 
