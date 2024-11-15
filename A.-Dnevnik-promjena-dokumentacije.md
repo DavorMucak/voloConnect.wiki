@@ -13,4 +13,5 @@
 | 1.1 | Dodavanje dokumentacije o arhitekturi sustava | Lovre Mahečić | 13.11.2024 |
 | 1.1 | Ažuriranje dokumentacije o arhitekturi sustava | Lovre Mahečić | 14.11.2024 |
 | 1.2 | Ažuriranje zahtjeva, ažuriranje obrazaca uporabe, ažuriranje popisa literature | Noa Oreški | 15.11.2024 |
+| 1.3 | Ažuriranje dokumentacije da bude u skladu s preporukama asistenta na sastanku | Lovre Mahečić | 15.11.2024 |
 
