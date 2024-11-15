@@ -10,5 +10,7 @@
 | 0.8 | Dodavanje sekvencijskih dijagrama | Danijela Džapo | 8.11.2024 |
 | 0.9 | Ažuriranje obrazaca uporabe, dodavanje UC dijagrama, ažuriranje dnevnika sastajanja | Noa Oreški | 8.11.2024 |
 | 1.0 | Dodavanje modela baze podataka | Dora Špoler | 8.11.2024 |
-| 1.1 | Dodavanje arhitekture sustava | Lovre Mahečić | 13.11.2024 |
+| 1.1 | Dodavanje dokumentacije o arhitekturi sustava | Lovre Mahečić | 13.11.2024 |
+| 1.1 | Ažuriranje dokumentacije o arhitekturi sustava | Lovre Mahečić | 14.11.2024 |
+| 1.2 | Ažuriranje zahtjeva, ažuriranje obrazaca uporabe, ažuriranje popisa literature | Noa Oreški | 15.11.2024 |
 
