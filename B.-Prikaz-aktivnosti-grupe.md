@@ -55,6 +55,22 @@
    * prikazivanje napretka u razvoju funkcionalnosti
       * objašnjene nejasnoće oko implementacije 
 
+
+
+7. sastanak
+* Datum: 13. prosinca 2024.
+* Prisustvovali: Danijela Džapo, Martina Dadić, Davor Mucak, Dora Špoler, Ena Dodig, Lovre Mahečić, Noa Oreški, Luka Plantak, Saša Kendjel
+* Teme sastanka:
+   * podjela bodova za 1. ciklus
+   * komentiranje pogrešaka iz 1. ciklusa
+
+
+8. sastanak
+* Datum: 20. prosinca 2024.
+* Prisustvovali: Danijela Džapo, Martina Dadić, Davor Mucak, Dora Špoler, Lovre Mahečić, Noa Oreški, Luka Plantak
+* Teme sastanka:
+   * komentiranje daljnjeg tijeka razvoja web aplikacije i dokumentacije
+
 # Tablica aktivnosti
 
 ![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
