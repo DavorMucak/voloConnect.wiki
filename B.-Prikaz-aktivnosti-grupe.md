@@ -78,6 +78,13 @@
    * komentiranje napretka razvoja web aplikacije
    * objašnjeni načini testiranja web aplikacije
 
+10. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali: Danijela Džapo, Davor Mucak, Dora Špoler, Ena Dodig, Lovre Mahečić, Noa Oreški, Luka Plantak, Saša Kendjel
+* Teme sastanka:
+   * komentiranje napretka razvoja web aplikacije
+   * dogovoreni detalji oko predaje projekta i usmenog odgovaranja
+
 # Tablica aktivnosti
 
 ![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
