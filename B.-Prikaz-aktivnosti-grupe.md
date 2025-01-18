@@ -85,6 +85,13 @@
    * komentiranje napretka razvoja web aplikacije
    * dogovoreni detalji oko predaje projekta i usmenog odgovaranja
 
+11. sastanak
+* Datum: 17. siječnja 2025.
+* Prisustvovali:  Davor Mucak, Dora Špoler, Noa Oreški
+* Teme sastanka:
+   * dogovoreni načini testiranje web aplikacije
+   * postavljanje Selenium IDE-a i JUnit-a
+
 # Tablica aktivnosti
 
 ![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
