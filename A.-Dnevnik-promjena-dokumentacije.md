@@ -15,4 +15,5 @@
 | 1.2 | Ažuriranje zahtjeva, ažuriranje obrazaca uporabe, ažuriranje popisa literature | Noa Oreški | 15.11.2024 |
 | 1.3 | Ažuriranje dokumentacije da bude u skladu s preporukama asistenta na sastanku | Lovre Mahečić | 15.11.2024 |
 | 1.4 | Dodavanja opisa korištenih tehnologija i alata | Noa Oreški | 18.1.2025 |
+| 1.5 | Ažuriranje opisa korištenih tehnologija i alata, dodavanje zaključka | Noa Oreški | 20.1.2025 |
 
