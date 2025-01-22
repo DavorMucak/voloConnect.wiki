@@ -92,6 +92,12 @@
    * dogovoreni načini testiranje web aplikacije
    * postavljanje Selenium IDE-a i JUnit-a
 
+12. sastanak
+* Datum: 22. siječnja 2025.
+* Prisustvovali:  Davor Mucak, Dora Špoler, Noa Oreški, Danijela Džapo
+* Teme sastanka:
+   * zajednički rad na razvoju i testiranju web aplikacije
+
 # Tablica aktivnosti
 
 ![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
