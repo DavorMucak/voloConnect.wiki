@@ -94,7 +94,7 @@
 
 12. sastanak
 * Datum: 22. siječnja 2025.
-* Prisustvovali:  Davor Mucak, Dora Špoler, Noa Oreški, Danijela Džapo
+* Prisustvovali:  Davor Mucak, Dora Špoler, Noa Oreški, Danijela Džapo, Martina Dadić
 * Teme sastanka:
    * zajednički rad na razvoju i testiranju web aplikacije
 
