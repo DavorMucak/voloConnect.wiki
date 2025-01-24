@@ -16,4 +16,6 @@
 | 1.3 | Ažuriranje dokumentacije da bude u skladu s preporukama asistenta na sastanku | Lovre Mahečić | 15.11.2024 |
 | 1.4 | Dodavanja opisa korištenih tehnologija i alata | Noa Oreški | 18.1.2025 |
 | 1.5 | Ažuriranje opisa korištenih tehnologija i alata, dodavanje zaključka | Noa Oreški | 20.1.2025 |
+| 1.6 | Dodavanje testnih slučajeva | Noa Oreški | 23.1.2025 |
+| 1.7 | Ažuriranje testnih slučajeva | Noa Oreški | 24.1.2025 |
 
