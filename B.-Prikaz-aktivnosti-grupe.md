@@ -112,7 +112,7 @@
 
 # Dijagram pregleda promjena
 
-
+![grafikon](https://github.com/user-attachments/assets/08162f9e-2bda-4b45-bb1e-6997ea45bd74)
 
 # Ključni izazovi i rješenja
 
