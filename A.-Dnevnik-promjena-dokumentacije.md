@@ -18,5 +18,5 @@
 | 1.5 | Ažuriranje opisa korištenih tehnologija i alata, dodavanje zaključka | Noa Oreški | 20.1.2025 |
 | 1.6 | Dodavanje testnih slučajeva | Noa Oreški | 23.1.2025 |
 | 1.7 | Ažuriranje testnih slučajeva | Noa Oreški | 24.1.2025 |
-| 1.8 | Dodavanje dijagrama stanja, aktivnosti, komponenti i razmještaja te opis puštanja aplikacije u pogon| Lovre Mahečić | 24.1.2025 |
+| 1.8 | Dodavanje dijagrama stanja, aktivnosti, komponenti i razmještaja te upute za puštanje aplikacije u pogon| Lovre Mahečić | 24.1.2025 |
 
