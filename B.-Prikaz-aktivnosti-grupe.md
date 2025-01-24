@@ -107,4 +107,13 @@
 
 # Tablica aktivnosti
 
-![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
+![tablica](https://github.com/user-attachments/assets/9809942e-30f5-4393-8134-5c973f862c52)
+
+
+# Dijagram pregleda promjena
+
+
+
+# Ključni izazovi i rješenja
+
+Glavni izazovi tijekom rada u grupi uključivali su manjak prethodnog iskustva u razvoju web aplikacija i kašnjenje. Odličnom komunikacijom članova tima rješena je većina problema, dok je kašnjenje predstavljalo problem tijekom cijelog trajanja razvoja web aplikacije. 
