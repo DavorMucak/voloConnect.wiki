@@ -116,4 +116,4 @@
 
 # Ključni izazovi i rješenja
 
-Glavni izazovi tijekom rada u grupi uključivali su manjak prethodnog iskustva u razvoju web aplikacija i kašnjenje. Odličnom komunikacijom i suradnjom članova tima rješena je većina problema, dok je kašnjenje predstavljalo problem tijekom cijelog trajanja razvoja web aplikacije. 
+Glavni izazovi tijekom razvojnog procesa uključivali su nedostatak prethodnog iskustva u razvoju web aplikacija i kašnjenje. Odličnom komunikacijom i suradnjom članova tima rješena je većina problema, dok je kašnjenje predstavljalo problem tijekom cijelog trajanja razvoja web aplikacije. 
