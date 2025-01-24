@@ -14,3 +14,7 @@
 14. "Gets stuck at > Building 80% > :bootRun" GitHub, objavio ayatzeck, 20. veljače 2018, https://github.com/hamvocke/spring-testing/issues/3
 15. "Gets stuck at > Building 80% > :bootRun" GitHub, objavio semroig, 12. lipnja 2023, https://github.com/appwrite/appwrite/issues/5690
 16. "Real world examples of websites using oauth2 for authorization" StackOverflow, objavio grit639, 21. svibnja 2021, https://stackoverflow.com/questions/67633463/real-world-examples-of-websites-using-oauth2-for-authorization
+17. "Java Unit Testing with JUnit - Tutorial - How to Create And Use Unit Tests" YouTube, objavio Coding with John, 18. siječnja 2022, https://www.youtube.com/watch?v=vZm0lHciFsQ
+18. "Java Testing - JUnit 5 Crash Course" YouTube, objavio freeCodeCamp.org, 12. siječnja 2021, https://www.youtube.com/watch?v=flpmSXVTqBI
+19. "How to use Selenium IDE" YouTube, objavio Test Automation 101, 20. listopada 2023, https://www.youtube.com/watch?v=fNMOtNOmPDM
+20. ChatGPT, <raspoloživo na: https://chatgpt.com/ >, [23.01.2025.]
