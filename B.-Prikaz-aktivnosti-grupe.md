@@ -98,6 +98,13 @@
 * Teme sastanka:
    * zajednički rad na razvoju i testiranju web aplikacije
 
+13. sastanak
+* Datum: 24. siječnja 2024.
+* Prisustvovali: Danijela Džapo, Martina Dadić, Davor Mucak, Dora Špoler, Ena Dodig, Lovre Mahečić, Noa Oreški, Luka Plantak, Saša Kendjel
+* Teme sastanka:
+   * kratko komentiranje napretka web aplikacije
+
+
 # Tablica aktivnosti
 
 ![image](https://github.com/user-attachments/assets/1082b885-2ce8-466e-9f80-9b65ded47d77)
